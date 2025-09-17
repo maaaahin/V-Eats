@@ -6,7 +6,7 @@ const MenuItemSchema = new mongoose.Schema({
     price: { type: Number, required: true },
     vendor: {
         type: mongoose.Schema.Types.ObjectId,
-        ref: 'User', // Refers to the User model
+        ref: 'User',
         required: true,
     },
 });
